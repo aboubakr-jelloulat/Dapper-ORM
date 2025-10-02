@@ -1,0 +1,8 @@
+//{
+//  "connection string": "Server=. ; Database=DigitalCurrency; User Id = sa; Password=sa123456"
+//}
+
+{
+  "constr": "Server = . ; Database = DigitalCurrency ; Integrated Security = SSPI ; TrustServerCertificate = True"
+}
+

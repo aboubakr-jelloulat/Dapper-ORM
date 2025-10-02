@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Dapper": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
